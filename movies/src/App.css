@@ -1,0 +1,29 @@
+
+.genre-container{
+  background-color: whitesmoke;
+  padding: 20px;
+  margin: 20px;
+  width:800px
+}
+
+.header{
+  margin-left: 250px;
+}
+.header2{
+  font-weight: 400px;
+  }
+
+  button{
+    margin:3px;
+    border-radius: 2px;
+    border: none;
+    background-color: lightgray;
+    cursor: pointer;
+  }
+  .table-header{
+    background-color: whitesmoke;
+  }
+  .main-table{
+    margin:20px;
+    width: 800px;
+  }
